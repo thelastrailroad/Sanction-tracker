@@ -2,6 +2,20 @@ import type { DeskEvent } from "./types";
 
 export const EVENTS: DeskEvent[] = [
   {
+    id: "e-2026-11-02-agoa-suspend",
+    date: "2026-11-02",
+    title: "US notifies intent to terminate South Africa from AGOA effective 1 January 2027",
+    summary:
+      "USTR Ambassador Jamieson Greer: President Trump found the governments of South Africa and Rwanda engaging in practices inconsistent with AGOA eligibility criteria. For SA: barriers that undermine American trade and investment, corruption, and threats to US national security and foreign policy interests. Notification to Congress and the SA government. Suspension effective 1 January 2027. SA was the largest AGOA beneficiary (~$1.7 billion in 2025 exports under the program). Ambassador Bozell called the outcome ‘predictable and preventable’ from Pretoria’s rejection of US concerns.",
+    kind: "us-action",
+    severity: "high",
+    channels: ["trade"],
+    actors: ["US", "SA"],
+    source: "USTR / Reuters",
+    sourceUrl: "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-issues-statement-president-trumps-intent-terminate-rwanda-and-south-africa-agoa",
+    flagged: true,
+  },
+  {
     id: "e-2026-10-16-graham-eo",
     date: "2026-10-16",
     title: "Trump issues EO implementing Graham Act — broad waivers, 500% Russia duty framework",
