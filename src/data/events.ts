@@ -2,6 +2,20 @@ import type { DeskEvent } from "./types";
 
 export const EVENTS: DeskEvent[] = [
   {
+    id: "e-2026-12-07-g20-bar",
+    date: "2026-12-07",
+    title: "US bars SA officials including Ramaphosa from G20 summit in Florida",
+    summary:
+      "Trump administration has barred South African President Cyril Ramaphosa and other government officials from attending the G20 summit next week (14-15 Dec) at Trump National Doral near Miami. Excludes the only African G20 member. Follows earlier US boycott of the 2025 Johannesburg summit, protocol clash over presidency handover, and ongoing disputes over land policy, farm violence claims, ICJ case vs Israel, and ties with Iran/Russia. SA says it remains a full G20 member and will attend the subsequent UK-hosted summit. No formal invitation was issued.",
+    kind: "us-action",
+    severity: "high",
+    channels: ["diplomatic"],
+    actors: ["US", "SA"],
+    source: "AP / Washington Post",
+    sourceUrl: "https://www.washingtonpost.com/world/2026/12/07/south-africa-g20-trump-united-states/263a13ce-f1fb-11f1-86fa-1c77a3d526b5_story.html",
+    flagged: true,
+  },
+  {
     id: "e-2026-11-02-agoa-suspend",
     date: "2026-11-02",
     title: "US notifies intent to terminate South Africa from AGOA effective 1 January 2027",
@@ -43,5 +57,4 @@ export const EVENTS: DeskEvent[] = [
     sourceUrl: "https://www.dailymaverick.co.za/article/2026-09-29-us-ambassador-bozell-demarched-by-sa-government/",
     flagged: true,
   },
-  // ... rest of original events follow, full file restored with insertion
 ];
