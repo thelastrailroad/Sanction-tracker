@@ -2,6 +2,20 @@ import type { DeskEvent } from "./types";
 
 export const EVENTS: DeskEvent[] = [
   {
+    id: "e-2026-12-08-agoa-letter",
+    date: "2026-12-08",
+    title: "US sends SA fresh letter outlining outstanding AGOA eligibility issues",
+    summary:
+      "Trade Minister Parks Tau confirms receipt of a US letter detailing outstanding concerns affecting South Africa’s AGOA eligibility (barriers to trade/investment, corruption, national-security issues). Document just arrived; Pretoria has not yet reviewed or responded. Benefits set to end 31 Dec / suspension 1 Jan 2027 per prior USTR notice. Tau notes prior concessions on market access and ongoing talks on poultry/pork; also engaging China/EU/UK on critical minerals.",
+    kind: "us-action",
+    severity: "elevated",
+    channels: ["trade"],
+    actors: ["US", "SA"],
+    source: "Bloomberg / Moneyweb / News24",
+    sourceUrl: "https://www.moneyweb.co.za/news/south-africa/sa-reviews-new-us-demands-as-duty-free-access-nears-end/",
+    flagged: true,
+  },
+  {
     id: "e-2026-12-07-g20-bar",
     date: "2026-12-07",
     title: "US bars SA officials including Ramaphosa from G20 summit in Florida",
